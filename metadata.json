@@ -1,0 +1,6 @@
+{
+  "name": "Satranç Koçum",
+  "description": "Stockfish motoru ve yapay zekâ destekli Türkçe satranç maç analiz ve kişisel gelişim uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
